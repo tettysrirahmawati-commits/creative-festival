@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrasi | Festival Kreativitas Mahasiswa 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>FKM 2026</a>
+      <nav aria-label="Menu utama">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="halaman2.html">Juri</a></li>
+          <li><a href="halaman3.html">Jadwal</a></li>
+          <li><a href="halaman4.html">Dokumentasi</a></li>
+          <li><a href="halaman5.html" class="aktif" aria-current="page">Registrasi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner b-violet">
+      <div class="wrap">
+        <p class="jejak"><a href="index.html">Home</a> / Registrasi</p>
+        <h1>Registrasi Peserta</h1>
+        <p class="lead">Isi data di bawah ini untuk mendaftar sebagai peserta workshop. Semua kolom wajib diisi.</p>
+      </div>
+    </section>
+
+    <div class="pita" aria-hidden="true">
+      <div class="jalan">
+        <span>Festival Kreativitas Mahasiswa 2026</span><span>Senin dan Selasa</span><span>Inovasi Digital</span><span>Daftar sekarang</span>
+        <span>Festival Kreativitas Mahasiswa 2026</span><span>Senin dan Selasa</span><span>Inovasi Digital</span><span>Daftar sekarang</span>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section class="isi dua">
+        <form action="#" method="post">
+          <fieldset class="seksi">
+            <legend data-no="1">Data diri</legend>
+            <div class="kolom">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Contoh: Siti Aminah" required>
+            </div>
+            <div class="kolom">
+              <label for="nim">NIM</label>
+              <input type="text" id="nim" name="nim" placeholder="Contoh: 2024123456" inputmode="numeric" required>
+            </div>
+            <div class="kolom">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+            </div>
+            <div class="kolom">
+              <span id="lbl-jk">Jenis kelamin</span>
+              <div class="radio" role="radiogroup" aria-labelledby="lbl-jk">
+                <label><input type="radio" name="jk" value="Laki-laki" required> Laki-laki</label>
+                <label><input type="radio" name="jk" value="Perempuan"> Perempuan</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="seksi">
+            <legend data-no="2">Pilihan kegiatan</legend>
+            <div class="kolom">
+              <label for="sesi">Pilihan sesi</label>
+              <select id="sesi" name="sesi" required>
+                <option value="">Pilih sesi</option>
+                <option>Senin, 08.00&ndash;09.30 - Pembukaan Festival</option>
+                <option>Senin, 09.30&ndash;11.00 - Presentasi Inovasi Digital</option>
+                <option>Selasa, 08.00&ndash;09.30 - Pameran Karya Mahasiswa</option>
+                <option>Selasa, 09.30&ndash;11.00 - Pengumuman Pemenang</option>
+              </select>
+            </div>
+            <div class="kolom">
+              <label for="status">Status peserta</label>
+              <select id="status" name="status" required>
+                <option value="">Pilih status</option>
+                <option>Mahasiswa aktif</option>
+                <option>Alumni</option>
+                <option>Umum</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <fieldset class="seksi">
+            <legend data-no="3">Tentang kamu</legend>
+            <div class="kolom penuh">
+              <label for="minat">Pengalaman atau minat bisnis digital</label>
+              <textarea id="minat" name="minat" placeholder="Ceritakan pengalaman atau minat Anda di bidang bisnis digital" required></textarea>
+            </div>
+          </fieldset>
+
+          <div class="kirim">
+            <button type="submit" class="btn">Registrasi</button>
+            <small>Pastikan data sudah benar sebelum dikirim.</small>
+          </div>
+        </form>
+
+        <aside class="panel" aria-label="Informasi pendaftaran">
+          <div class="kartu">
+            <h2>Cara mendaftar</h2>
+            <ol>
+              <li>Isi data diri dengan lengkap.</li>
+              <li>Pilih sesi dan status peserta.</li>
+              <li>Ceritakan minat bisnis digital Anda.</li>
+              <li>Tekan tombol Registrasi.</li>
+            </ol>
+          </div>
+          <div class="kartu biru">
+            <h2>Sesi tersedia</h2>
+            <ul>
+              <li><span>Pembukaan Festival</span><b>Senin 08.00</b></li>
+              <li><span>Presentasi Inovasi Digital</span><b>Senin 09.30</b></li>
+              <li><span>Pameran Karya Mahasiswa</span><b>Selasa 08.00</b></li>
+              <li><span>Pengumuman Pemenang</span><b>Selasa 09.30</b></li>
+            </ul>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <strong>Festival Kreativitas Mahasiswa 2026</strong>
+        <p>Diselenggarakan oleh organisasi kemahasiswaan Universitas Pamulang Kampus Serang.</p>
+      </div>
+      <p>&copy; 2026 Panitia FKM. Seluruh hak dilindungi.</p>
+    </div>
+  </footer>
+</body>
+</html>
